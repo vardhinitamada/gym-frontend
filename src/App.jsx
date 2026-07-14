@@ -25,7 +25,7 @@ function App() {
   };
 
   const createMember = async () => {
-    await fetch("http://localhost:8000/create/member", {
+    await fetch("", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
@@ -50,7 +50,7 @@ function App() {
   };
 
   const getMembers = async () => {
-    const response = await fetch("http://localhost:8000/all/members");
+    const response = await fetch("https://gym-backend-dxzn.onrender.com/all/members");
     const data = await response.json();
     setMembers(data);
   };
@@ -63,7 +63,7 @@ function App() {
     const phoneNumber = prompt("Enter Phone Number:");
     const joinedAt = prompt("Enter Joined Date:");
 
-    await fetch("http://localhost:8000/update/member", {
+    await fetch("https://gym-backend-dxzn.onrender.com/update/member", {
       method: "PUT",
       headers: {
         "Content-Type": "application/json",
@@ -84,7 +84,7 @@ function App() {
   };
 
   const deleteMember = async (memberId) => {
-    await fetch("http://localhost:8000/delete/member", {
+    await fetch("https://gym-backend-dxzn.onrender.com/delete/member", {
       method: "DELETE",
       headers: {
         "Content-Type": "application/json",
